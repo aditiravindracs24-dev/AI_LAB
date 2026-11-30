@@ -4,7 +4,7 @@
   "metadata": {
     "colab": {
       "provenance": [],
-      "authorship_tag": "ABX9TyPWSpzVmeBS9HxetIi9EaQ4",
+      "authorship_tag": "ABX9TyMSUY7R90l070h7ae62B75P",
       "include_colab_link": true
     },
     "kernelspec": {
@@ -23,7 +23,7 @@
         "colab_type": "text"
       },
       "source": [
-        "<a href=\"https://colab.research.google.com/github/aditiravindracs24-dev/AI_LAB/blob/main/Week-10_Implement_Alpha-Beta_Pruning\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+        "<a href=\"https://colab.research.google.com/github/aditiravindracs24-dev/AI_LAB/blob/main/1WA24CS017_Week-10_Implement_Alpha-Beta_Pruning\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
       ]
     },
     {
@@ -34,7 +34,7 @@
           "base_uri": "https://localhost:8080/"
         },
         "id": "v3F2kHxenYvn",
-        "outputId": "c45cbb25-49ed-44c2-9746-309b0001d077"
+        "outputId": "e8fea453-28f4-4253-eb2b-488ae003b145"
       },
       "outputs": [
         {
@@ -114,7 +114,7 @@
         "        return value\n",
         "\n",
         "\n",
-        "# Game tree (change values as required)\n",
+        "\n",
         "tree = [\n",
         "    [3, 5],\n",
         "    [2, 9]\n",
